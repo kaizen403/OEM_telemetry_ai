@@ -1,0 +1,36 @@
+{
+  "name": "oem-telemetry-frontend",
+  "version": "0.1.0-prototype",
+  "packageManager": "pnpm@10.27.0",
+  "private": true,
+  "description": "Building agentic AI workflow and data intelligence solutions for OEM telemetry devices.",
+  "keywords": [
+    "agentic-ai",
+    "oem-telemetry",
+    "workflow",
+    "data-intelligence",
+    "frontend"
+  ],
+  "author": "OEM Telemetry AI",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "biome check",
+    "format": "biome format --write"
+  },
+  "dependencies": {
+    "next": "16.1.1",
+    "react": "19.2.3",
+    "react-dom": "19.2.3"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.2.0",
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "name": "oem-telemetry",
+  "version": "0.1.0-prototype",
+  "private": true,
+  "description": "Building agentic AI workflow and data intelligence solutions for OEM telemetry devices.",
+  "packageManager": "pnpm@10.27.0"
+}

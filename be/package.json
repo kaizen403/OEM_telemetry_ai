@@ -1,13 +1,19 @@
 {
-  "name": "be",
-  "version": "1.0.0",
-  "description": "",
+  "name": "oem-telemetry-backend",
+  "version": "0.1.0-prototype",
+  "description": "Building agentic AI workflow and data intelligence solutions for OEM telemetry devices.",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "keywords": [],
-  "author": "",
+  "keywords": [
+    "agentic-ai",
+    "oem-telemetry",
+    "workflow",
+    "data-intelligence",
+    "backend"
+  ],
+  "author": "OEM Telemetry AI",
   "license": "ISC",
   "packageManager": "pnpm@10.27.0"
 }
