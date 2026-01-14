@@ -2,8 +2,11 @@
   "name": "oem-telemetry-backend",
   "version": "0.1.0-prototype",
   "description": "Building agentic AI workflow and data intelligence solutions for OEM telemetry devices.",
-  "main": "index.js",
+  "type": "module",
+  "main": "src/index.js",
   "scripts": {
+    "dev": "node src/index.js",
+    "start": "node src/index.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [
@@ -15,5 +18,12 @@
   ],
   "author": "OEM Telemetry AI",
   "license": "ISC",
-  "packageManager": "pnpm@10.27.0"
+  "packageManager": "pnpm@10.27.0",
+  "dependencies": {
+    "@langchain/langgraph": "latest",
+    "better-auth": "latest",
+    "convex": "latest",
+    "express": "latest",
+    "langchain": "latest"
+  }
 }
